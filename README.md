@@ -1,6 +1,7 @@
-## Hello world 👋
+
 
 <!--
+## Hello world 👋
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
@@ -10,7 +11,7 @@
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi, I'm Aurora
+# Hello world, I'm Aurora 👋
 
 CS student at Henry Ford College and a technical co-op at DTE Energy, transferring to UM-Dearborn for a B.S. in Computer and Information Science.
 
