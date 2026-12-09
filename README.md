@@ -17,7 +17,7 @@ CS student at Henry Ford College and a technical co-op at DTE Energy, transferri
 
 ## What I've built 🌱
 - **[DecorDyeIndicator](https://github.com/aurora-avery/DecorDyeIndicator)**: a World of Warcraft addon (Lua) that marks dyeable housing decor.
-- **[DecorMapPins](https://github.com/aurora-avery/DecorMapPins)** and **[VendorCurrencyHelper](https://github.com/aurora-avery/VendorCurrencyHelper)**: more open-source WoW addons, published on [CurseForge] (https://www.curseforge.com/members/aurora_avery/projects).
+- **[DecorMapPins](https://github.com/aurora-avery/DecorMapPins)** and **[VendorCurrencyHelper](https://github.com/aurora-avery/VendorCurrencyHelper)**: more open-source WoW addons, published on [CurseForge](https://www.curseforge.com/members/aurora_avery/projects).
 - **Internal BRM search tool at DTE Energy**: built in Microsoft Power Apps with no prior experience.
 - **WoW Forever: LAN Party!**: a CodePath WEB 101 project. [Live site](https://scaling-mocha-elephant-597.vscodeedu.app/) · [Code](https://github.com/aurora-avery/AAvery_WEB101)
 
